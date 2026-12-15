@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-labelledby="title desc">
+<title id="title">Anirudh — developer terminal</title><desc id="desc">Binary spider ASCII art alongside developer information and public GitHub statistics.</desc>
+<rect x="1" y="1" width="998" height="548" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x="2" y="2" width="996" height="42" rx="12" fill="#161b22"/>
+<path d="M2 44H998" stroke="#30363d"/>
+<circle cx="22" cy="22" r="5" fill="#e35e67"/>
+<circle cx="41" cy="22" r="5" fill="#c6a362"/>
+<circle cx="60" cy="22" r="5" fill="#6c987c"/>
+<text x="500" y="27" fill="#8b949e" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" xml:space="preserve">anirudh@github: ~</text>
+<path d="M20 65 L105.0 65.0" stroke="#222b35" fill="none"/>
+<path d="M20 65 L100.8 91.3" stroke="#222b35" fill="none"/>
+<path d="M20 65 L88.8 115.0" stroke="#222b35" fill="none"/>
+<path d="M20 65 L70.0 133.8" stroke="#222b35" fill="none"/>
+<path d="M20 65 L46.3 145.8" stroke="#222b35" fill="none"/>
+<path d="M20 65 L20.0 150.0" stroke="#222b35" fill="none"/>
+<path d="M40 65 A20 20 0 0 1 20 85" stroke="#222b35" fill="none"/>
+<path d="M57 65 A37 37 0 0 1 20 102" stroke="#222b35" fill="none"/>
+<path d="M74 65 A54 54 0 0 1 20 119" stroke="#222b35" fill="none"/>
+<path d="M90 65 A70 70 0 0 1 20 135" stroke="#222b35" fill="none"/>
+<text x="23" y="83.0" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">             10               10             </text>
+<text x="23" y="98.2" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">            001               000            </text>
+<text x="23" y="113.4" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">    0     110                   001     0    </text>
+<text x="23" y="128.6" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">   00    010                     000    11   </text>
+<text x="23" y="143.8" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">   00    1000                   1000    01   </text>
+<text x="23" y="159.0" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">  111     111        000        011     111  </text>
+<text x="23" y="174.2" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">   001    0101     1001111     1001    100   </text>
+<text x="23" y="189.39999999999998" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">   1111    10110  010010011  10011    1011   </text>
+<text x="23" y="204.6" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">    1110    000000010110011100111    1101    </text>
+<text x="23" y="219.79999999999998" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">     1000    0100100000100010111    1001     </text>
+<text x="23" y="235.0" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">      111100011100010010110101000100110      </text>
+<text x="23" y="250.2" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">       0111011110000101010110010101101       </text>
+<text x="23" y="265.4" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">            110000001011000000100            </text>
+<text x="23" y="280.6" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">            010101110011100010000            </text>
+<text x="23" y="295.79999999999995" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">       0100110000100100110111010101011       </text>
+<text x="23" y="311.0" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">     10010010010101001100011110110101110     </text>
+<text x="23" y="326.2" fill="#aeb9c9" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">    111000    00110010111011010    010100    </text>
+<text x="23" y="341.4" fill="#aeb9c9" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">   1000     101011100000100011011     0110   </text>
+<text x="23" y="356.59999999999997" fill="#aeb9c9" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">  1000      0101 01111001001 1000      0110  </text>
+<text x="23" y="371.8" fill="#aeb9c9" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve"> 0011       010  10011011110  010       1001 </text>
+<text x="23" y="387.0" fill="#aeb9c9" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">  10        110  00010010101  100        01  </text>
+<text x="23" y="402.2" fill="#aeb9c9" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">   11       01   00100000001   01       10   </text>
+<text x="23" y="417.4" fill="#aeb9c9" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">   00      110   10001101000   111      01   </text>
+<text x="23" y="432.59999999999997" fill="#aeb9c9" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">    10     000    111001011    001     11    </text>
+<text x="23" y="447.79999999999995" fill="#aeb9c9" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">    11     1001    0101101    1100     00    </text>
+<text x="23" y="463.0" fill="#aeb9c9" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">           011010   10111   000111           </text>
+<text x="23" y="478.2" fill="#aeb9c9" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.1" font-weight="normal" text-anchor="start" xml:space="preserve">              1011         1101              </text>
+<text x="198" y="515" fill="#8b949e" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="10" font-weight="normal" text-anchor="middle" xml:space="preserve">[ 0101 / BUILD. CONNECT. EVOLVE. ]</text>
+<path d="M395 69V522" stroke="#30363d" stroke-dasharray="3 6"/>
+<text x="418" y="82" fill="#f0f6fc" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="21" font-weight="bold" text-anchor="start" xml:space="preserve">Anirudh</text>
+<text x="513" y="82" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="18" font-weight="bold" text-anchor="start" xml:space="preserve">@github</text>
+<text x="418" y="107" fill="#58616c" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" font-weight="normal" text-anchor="start" xml:space="preserve">────────────────────────────────────────────────</text>
+<text x="418" y="130" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">Role.........:</text>
+<text x="550" y="130" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">Android Developer · CSE (AI)</text>
+<text x="418" y="151" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">Education....:</text>
+<text x="550" y="151" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">B.Tech undergraduate</text>
+<text x="418" y="172" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">OS...........:</text>
+<text x="550" y="172" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">Windows / Android</text>
+<text x="418" y="193" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">IDE..........:</text>
+<text x="550" y="193" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">Android Studio</text>
+<text x="418" y="214" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">Languages....:</text>
+<text x="550" y="214" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">Kotlin, Python, JavaScript</text>
+<text x="418" y="235" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">Mobile.......:</text>
+<text x="550" y="235" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">Compose, Hilt, Room, WorkManager</text>
+<text x="418" y="256" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">AI...........:</text>
+<text x="550" y="256" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">Gemini, PyTorch, ExecuTorch</text>
+<text x="418" y="277" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">Backend......:</text>
+<text x="550" y="277" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">Firebase, FastAPI, MERN projects</text>
+<text x="418" y="306" fill="#f0f6fc" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13" font-weight="bold" text-anchor="start" xml:space="preserve">CURRENT WORK</text>
+<text x="418" y="326" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">Flagship.....:</text>
+<text x="550" y="326" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">DroidMind</text>
+<text x="418" y="346" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">Team work....:</text>
+<text x="550" y="346" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">PlantCareAI / ShwaasAI</text>
+<text x="418" y="366" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">Research.....:</text>
+<text x="550" y="366" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">Code-model vulnerability detection</text>
+<text x="418" y="386" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">Leadership...:</text>
+<text x="550" y="386" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">KRIVA · Vice President</text>
+<text x="418" y="414" fill="#f0f6fc" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13" font-weight="bold" text-anchor="start" xml:space="preserve">GITHUB / PUBLIC</text>
+<text x="418" y="434" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">Repositories.:</text>
+<text x="550" y="434" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">not synced</text>
+<text x="418" y="454" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">Followers....:</text>
+<text x="550" y="454" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">not synced</text>
+<text x="418" y="474" fill="#dc6671" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" xml:space="preserve">Stars earned.:</text>
+<text x="550" y="474" fill="#dce2eb" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" xml:space="preserve">not synced</text>
+<rect x="418" y="498" width="17" height="12" rx="2" fill="#30363d"/>
+<rect x="438" y="498" width="17" height="12" rx="2" fill="#8b949e"/>
+<rect x="458" y="498" width="17" height="12" rx="2" fill="#e6edf3"/>
+<rect x="478" y="498" width="17" height="12" rx="2" fill="#dc6671"/>
+<rect x="498" y="498" width="17" height="12" rx="2" fill="#9f4650"/>
+<rect x="518" y="498" width="17" height="12" rx="2" fill="#bba0a5"/>
+<text x="553" y="509" fill="#8b949e" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="12" font-weight="normal" text-anchor="start" xml:space="preserve">$ keep building_</text>
+</svg>
