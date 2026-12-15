@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="165" viewBox="0 0 440 165" role="img" aria-label="DroidMind project card">
+<defs><clipPath id="card"><rect x="1" y="1" width="438" height="163" rx="11"/></clipPath></defs>
+<g clip-path="url(#card)"><rect x="1" y="1" width="438" height="163" rx="11" fill="#0d1117" stroke="#3a353d" stroke-width="2"/>
+<rect x="1" y="1" width="4" height="163" fill="#d96272"/>
+<g fill="none" stroke="#804652" stroke-width="0.8" opacity="0.45"><path d="M411 10 l75.0 0.0"/><path d="M411 10 l71.3 23.2"/><path d="M411 10 l60.7 44.1"/><path d="M411 10 l44.1 60.7"/><path d="M411 10 l23.2 71.3"/><path d="M411 10 l0.0 75.0"/><path d="M411 10 l-23.2 71.3"/><path d="M411 10 l-44.1 60.7"/><path d="M411 10 l-60.7 44.1"/><path d="M411 10 l-71.3 23.2"/><path d="M411 10 l-75.0 0.0"/><polyline points="428.0,10.0 427.2,15.3 424.8,20.0 421.0,23.8 416.3,26.2 411.0,27.0 405.7,26.2 401.0,23.8 397.2,20.0 394.8,15.3 394.0,10.0"/><polyline points="445.0,10.0 443.3,20.5 438.5,30.0 431.0,37.5 421.5,42.3 411.0,44.0 400.5,42.3 391.0,37.5 383.5,30.0 378.7,20.5 377.0,10.0"/><polyline points="462.0,10.0 459.5,25.8 452.3,40.0 441.0,51.3 426.8,58.5 411.0,61.0 395.2,58.5 381.0,51.3 369.7,40.0 362.5,25.8 360.0,10.0"/><polyline points="479.0,10.0 475.7,31.0 466.0,50.0 451.0,65.0 432.0,74.7 411.0,78.0 390.0,74.7 371.0,65.0 356.0,50.0 346.3,31.0 343.0,10.0"/></g>
+<g font-family="monospace"><text x="18" y="25" fill="#df7885" font-size="11" letter-spacing="1.1">PROJECT_01 / SELECTED WORK</text>
+<text x="18" y="56" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="23" font-weight="700">DroidMind</text>
+<text x="18" y="81" fill="#b1bac5" font-size="12">Native Android AI assistant</text><text x="18" y="99" fill="#b1bac5" font-size="12">Hybrid routing · smart routines</text>
+<path d="M18 114 H422" stroke="#30363d"/><text x="18" y="139" fill="#df7885" font-size="11" letter-spacing="0.5">KOTLIN / COMPOSE / GEMINI</text><text x="421" y="139" fill="#8b949e" text-anchor="end" font-size="10">VIEW REPO</text></g>
+<path d="M389 48h16v16m0-16-18 18" fill="none" stroke="#d96272" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
