@@ -56,6 +56,21 @@
 
 ---
 
+## Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Anirudh071006">
+  <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="mailto:anirudh47k@gmail.com">
+  <img src="https://img.shields.io/badge/Email-9E3545?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+</div>
+
+---
+
 <div align="center">
 
 **Build. Connect. Evolve.**
