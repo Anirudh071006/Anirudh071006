@@ -1,52 +1,39 @@
 
-name: Update Developer Profile
+<div align="center">
+  <img src="./terminal.svg" alt="Anirudh - Developer Terminal" width="100%" />
+</div>
 
-on:
-  schedule:
-    - cron: "0 */6 * * *"
-  workflow_dispatch:
+---
 
-permissions:
-  contents: write
+## Web of Projects
 
-concurrency:
-  group: profile-update
-  cancel-in-progress: false
+| Project | Description |
+| :--- | :--- |
+| [DroidMind](https://github.com/Anirudh071006/DroidMind) | Native Android AI assistant |
+| [PlantCareAI](https://github.com/KUSH2005-IND/PlantCareAI) | Edge AI and intelligent crop assistance |
+| [ShwaasAI](https://github.com/Anirudh071006/Shwaas-AI) | Multimodal healthcare triage research |
+| [Lost & Found](https://github.com/Anirudh071006/lost-found-system) | Lost and found management system |
+| [Employee AI](https://github.com/Anirudh071006/employee-ai-performance-system) | Employee performance system |
+| [Candidate Shortlisting](https://github.com/Anirudh071006/candidate-shortlisting-system) | Candidate shortlisting system |
 
-jobs:
-  update-profile:
-    runs-on: ubuntu-latest
+<details>
+<summary>Explore more projects</summary>
 
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+- [MERN Task Manager](https://github.com/Anirudh071006/-mern-task-manager)
+- [Portfolio](https://github.com/Anirudh071006/Portfolio)
+- [BERT Analysis](https://github.com/Anirudh071006/Bert_Analysis_NLP)
+- [Deep Learning](https://github.com/Anirudh071006/DeepLearning)
+- [CNN Project](https://github.com/Anirudh071006/CNN-project)
+- [Student Dashboard](https://github.com/Anirudh071006/Student-dashboard)
+- [Banking Management](https://github.com/Anirudh071006/Banking-Management-System)
+- [Library Management](https://github.com/Anirudh071006/library-management-system)
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+</details>
 
-      - name: Generate terminal profile
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          SYNC_STATS: "1"
-        run: python scripts/render_profile.py
+---
 
-      - name: Generate contribution web
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/render_contributions.py
+<div align="center">
 
-      - name: Commit updated profile
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+**Build. Connect. Evolve.**
 
-          git add terminal.svg contribution-web.svg
-
-          if git diff --cached --quiet; then
-            echo "No changes to commit"
-          else
-            git commit -m "chore: update profile and contribution web"
-            git push
-          fi
+</div>
