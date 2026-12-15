@@ -1,25 +1,8 @@
 
-```text
-                                 Anirudh@GitHub
-    01                   10      ─────────────────────────────────────
-     10                 01       Role........ Android Developer
-      01      010      10        Education... B.Tech CSE (AI)
-       10    10101    01         OS.......... Windows / Android
-        010  01010  101          IDE......... Android Studio / VS Code
-  01       101010101       10    Languages... Kotlin, Python, Java, JS
-   1010101010101010101010101     Android..... Compose, Hilt, Room
-         10101010101             AI/ML....... Gemini, DL, NLP, CV
-   0101010101010101010101010     Backend..... Firebase, FastAPI
-  10      10101010101      01    Database.... SQLite, MongoDB
-        01  0101010  10          ─────────────────────────────────────
-       10   1010101   01         Projects.... DroidMind, PlantCareAI
-      01     01010     10                     ShwaasAI
-     10       101       01       Research.... Vulnerability Detection
-    01         0         10      Leadership.. Vice President @ KRIVA
-                                 Location.... India
-```
+<div align="center">
+  <img src="./terminal.svg" alt="Anirudh - Developer Terminal" width="100%" />
+</div>
 
----
 
 ## Web of Projects
 
