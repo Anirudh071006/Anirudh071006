@@ -15,14 +15,30 @@
 
 ## Web of Projects
 
-| Project | Description |
-| :--- | :--- |
-| [DroidMind](https://github.com/Anirudh071006/DroidMind) | Native Android AI assistant |
-| [PlantCareAI](https://github.com/KUSH2005-IND/PlantCareAI) | Edge AI and intelligent crop assistance |
-| [ShwaasAI](https://github.com/Anirudh071006/Shwaas-AI) | Multimodal healthcare triage research |
-| [Lost & Found](https://github.com/Anirudh071006/lost-found-system) | Lost and found management system |
-| [Employee AI](https://github.com/Anirudh071006/employee-ai-performance-system) | Employee performance system |
-| [Candidate Shortlisting](https://github.com/Anirudh071006/candidate-shortlisting-system) | Candidate shortlisting system |
+<div align="center">
+
+<a href="https://github.com/Anirudh071006/DroidMind">
+  <img src="./droidmind.svg" width="48%" alt="DroidMind" />
+</a>
+<a href="https://github.com/KUSH2005-IND/PlantCareAI">
+  <img src="./plantcareai.svg" width="48%" alt="PlantCareAI" />
+</a>
+
+<a href="https://github.com/Anirudh071006/Shwaas-AI">
+  <img src="./shwaasai.svg" width="48%" alt="ShwaasAI" />
+</a>
+<a href="https://github.com/Anirudh071006/employee-ai-performance-system">
+  <img src="./employee-ai.svg" width="48%" alt="Employee AI" />
+</a>
+
+<a href="https://github.com/Anirudh071006/candidate-shortlisting-system">
+  <img src="./candidate-shortlisting.svg" width="48%" alt="Candidate Shortlisting" />
+</a>
+<a href="https://github.com/Anirudh071006/lost-found-system">
+  <img src="./lost-found.svg" width="48%" alt="Lost and Found" />
+</a>
+
+</div>
 
 <details>
 <summary>Explore more projects</summary>
